@@ -15,3 +15,6 @@
 .lc__tile span{display:block;transform:rotate(-90deg)}
 .lc__tab{left:89.851cqw;top:58.416cqw;width:6.453cqw;height:14.851cqw;background:#fff;-webkit-mask:radial-gradient(circle 1.856cqw at 0 50%,transparent 97%,#000 100%);mask:radial-gradient(circle 1.856cqw at 0 50%,transparent 97%,#000 100%);display:flex;align-items:center;justify-content:flex-end;padding-right:0.866cqw}
 .lc__tab span{writing-mode:vertical-rl;white-space:pre;text-transform:none;color:#000;font-size:max(9px,2.048cqw);letter-spacing:-.02em}
+.lc--card{aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;transition:transform .5s ease}
+.case:hover .lc--card{transform:scale(1.01)}
+.lc--card .lc__stage{height:100%;width:auto;min-width:0}
