@@ -7,8 +7,9 @@
   <meta name="description" content="Sève: a self-initiated e-commerce project — a shop that reads the label for you. UI/UX case study by Yulia Holodryga.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500&family=Inter:wght@400;500&family=Instrument+Serif&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="case.css">
   <style>
     .casepage{display:flex;flex-direction:column;background:#fff}
     .casepage img{width:100%;height:auto;max-width:none}
@@ -29,10 +30,49 @@
 
 <main>
   <div class="casebar"><a href="/#work">← All work</a><a href="https://www.behance.net/Lilivy" target="_blank" rel="noopener">Behance ↗</a></div>
-  <div class="casepage">
-    <img src="assets/seve-00-cover.jpg" alt="Sève — Sève cover" >
-    <img src="assets/seve-01-overview.jpg" alt="Sève — Overview" >
-    <img src="assets/seve-02-problem.jpg" alt="Sève — Problem" loading="lazy">
+  <div class="casepage case-page">
+    <section class="cv" aria-label="Sève cover">
+      <img class="cv__bg" src="assets/seve-cover-bg.jpg" alt="">
+      <div class="cv__vig"></div>
+      <div class="cv__logo">Sève</div>
+      <p class="cv__cap">A botanical skincare shop that reads every label for you.<br>Every ingredient named. Filtered by what your skin avoids.<br>UI/UX case study, 2026.</p>
+    </section>
+
+    <section class="ov" aria-label="Overview">
+      <div class="ov__row">
+        <h1 class="ov__h"><span class="sv">Sève</span>. A shop that<br>reads the label<br>for you.</h1>
+        <div class="ov__side">
+          <div class="ov__label"><span>01</span><span>Overview</span></div>
+          <p class="ov__lead">A self-initiated project: I designed the brand’s e-commerce site end to end — from product discovery to UI, states and mobile — working with Claude as an AI partner.</p>
+          <a class="ov__cta" href="#process"><u>See the process</u><i>↓</i></a>
+        </div>
+      </div>
+      <div class="meta4">
+        <div><h4>Role</h4><p>UI/UX designer</p></div>
+        <div><h4>Scope</h4><p>5 pages + states, mobile</p></div>
+        <div><h4>Tools</h4><p>Figma, Claude, Notion</p></div>
+        <div><h4>Year</h4><p>2026</p></div>
+      </div>
+      <div class="tiles">
+        <div class="tile tile--photo"><img src="assets/seve-tile-portrait.jpg" alt="Close-up of skin with a botanical cream"><span class="badge">Sensitive skin</span></div>
+        <div class="tile tile--card">
+          <div class="fit">
+            <div class="fit__head"><span>Formula check<sup>2</sup></span><span>×</span></div>
+            <div class="fit__item">
+              <div class="fit__img"><img src="assets/seve-product-toner.jpg" alt="Calm Petal Toner bottle"></div>
+              <div class="fit__info"><div class="fit__name">Calm Petal Toner</div><div class="fit__brand">Another brand · 150 ml</div><div class="fit__warn">Contains 2 things you avoid</div></div>
+            </div>
+            <div class="fit__why">Why</div>
+            <div class="fit__row">Lavandula Angustifolia Oil<span>= lavender</span></div>
+            <div class="fit__row">Linalool<span>= lavender’s scent</span></div>
+            <div class="fit__row">Parfum<span>= unknown, may include it</span></div>
+            <div class="fit__btn">Show 3 formulas that fit</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <img id="process" src="assets/seve-02-problem.jpg" alt="Sève — Problem" loading="lazy">
     <img src="assets/seve-03-research.jpg" alt="Sève — Research" loading="lazy">
     <img src="assets/seve-04-cjm.jpg" alt="Sève — Customer journey map" loading="lazy">
     <img src="assets/seve-05-pain-market.jpg" alt="Sève — Pain points and market" loading="lazy">
