@@ -24,3 +24,8 @@
 .lc .lc__stage>img.tc__bg{left:0;top:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;background:none;transform:none!important;transition:none}
 .lc .lc__stage>p.tc__t{color:#f6f6f6;font-weight:400;font-size:max(8px,1.656cqw);line-height:1.2;letter-spacing:0;text-transform:uppercase;white-space:normal}
 .lc .lc__stage>p.tc__t:first-of-type{white-space:nowrap}
+
+/* Getmancar cover (808x630 design) */
+.lc.gc{background:#000}
+.lc .lc__stage>img.gc__i{position:absolute;max-width:none;height:auto;aspect-ratio:auto;background:none;border-radius:0;transform:none!important;transition:none;object-fit:fill}
+.lc .gc__circle{position:absolute;left:-1.98cqw;top:38.99cqw;width:103.96cqw;aspect-ratio:1;border-radius:50%;background:#cdcdcd}
