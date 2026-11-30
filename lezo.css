@@ -1,0 +1,17 @@
+/* Lezo case — adaptive coded cover (808x630 design, scaled with container units) */
+.lc{background:#dbdbdb url(assets/lezo-paper.jpg) center/cover;display:flex;justify-content:center;padding:0}
+.lc__stage{position:relative;container-type:inline-size;width:min(100%,calc((100vh - 110px)*1.2825));min-width:min(100%,340px);aspect-ratio:808/630;overflow:hidden;color:#3b3b3b;font-family:'Inter',sans-serif;font-weight:500;text-transform:uppercase}
+.lc__stage>*{position:absolute;margin:0}
+.lc__sub{left:21.287cqw;top:4.084cqw;width:54.208cqw;text-align:center;font-family:'Times New Roman',Times,serif;font-weight:400;text-transform:none;font-size:max(15px,3.960cqw);line-height:1.1}
+.lc__title{left:17.822cqw;top:10.025cqw;font-size:12.376cqw;line-height:1;letter-spacing:-.02em;text-transform:lowercase;color:#202539;white-space:nowrap;font-weight:400;font-family:'Inter',sans-serif}
+.lc__sculpt{left:28.094cqw;top:14.233cqw;width:39.975cqw;height:51.733cqw;overflow:hidden}
+.lc__sculpt img{width:100%;height:100%;object-fit:cover;display:block}
+.lc__side{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;font-size:max(8.5px,1.733cqw);letter-spacing:-.02em;line-height:1.2;white-space:nowrap;width:2.104cqw}
+.lc__side--l{transform:rotate(180deg)}
+.lc__tag{left:32.550cqw;top:68.441cqw;width:34.158cqw;text-align:center;font-size:max(8.5px,1.733cqw);letter-spacing:-.02em;line-height:1.2}
+.lc__ai{width:5.081cqw;aspect-ratio:1;border-radius:50%;background:#f3f3f1;display:grid;place-items:center;text-transform:lowercase;color:#000;font-size:max(9px,2.333cqw);letter-spacing:-.02em}
+.lc__ai span{display:block;transform:rotate(-90deg)}
+.lc__tile{width:4.950cqw;aspect-ratio:1;background:#fff;transform:rotate(-23.61deg);display:grid;place-items:center;text-transform:lowercase;color:#000;font-size:max(9px,2.311cqw);letter-spacing:-.02em}
+.lc__tile span{display:block;transform:rotate(-90deg)}
+.lc__tab{left:89.851cqw;top:58.416cqw;width:6.453cqw;height:14.851cqw;background:#fff;-webkit-mask:radial-gradient(circle 1.856cqw at 0 50%,transparent 97%,#000 100%);mask:radial-gradient(circle 1.856cqw at 0 50%,transparent 97%,#000 100%);display:flex;align-items:center;justify-content:flex-end;padding-right:0.866cqw}
+.lc__tab span{writing-mode:vertical-rl;white-space:pre;text-transform:none;color:#000;font-size:max(9px,2.048cqw);letter-spacing:-.02em}
