@@ -20,3 +20,7 @@
 .lc--card .lc__stage{width:72.14cqw;min-width:0}
 .lc .lc__stage>p{color:#3b3b3b}
 .lc .lc__stage>p.lc__title{color:#202539}
+.lc.tc{background:#2626ea}
+.lc .lc__stage>img.tc__bg{left:0;top:0;width:100%;height:100%;aspect-ratio:auto;object-fit:cover;border-radius:0;background:none;transform:none!important;transition:none}
+.lc .lc__stage>p.tc__t{color:#f6f6f6;font-weight:400;font-size:max(8px,1.656cqw);line-height:1.2;letter-spacing:0;text-transform:uppercase;white-space:normal}
+.lc .lc__stage>p.tc__t:first-of-type{white-space:nowrap}
