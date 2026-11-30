@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="case.css">
   <style>
     .casepage{display:flex;flex-direction:column;background:#fff}
-    .casepage img{width:100%;height:auto;max-width:none}
+    .casepage > img{width:100%;height:auto;max-width:none}
     .casebar{display:flex;justify-content:space-between;align-items:center;padding:8px var(--pad) 24px;font-size:15px;color:var(--meta)}
     .casebar a:hover{opacity:.6}
   </style>
@@ -72,8 +72,61 @@
       </div>
     </section>
 
-    <img id="process" src="assets/seve-02-problem.jpg" alt="Sève — Problem" loading="lazy">
-    <img src="assets/seve-03-research.jpg" alt="Sève — Research" loading="lazy">
+    <section class="sec pb" id="process" aria-label="Problem">
+      <div class="sec__label"><span>02</span><span>Problem</span></div>
+      <h2 class="h2 pb__h">
+        <span class="row">One word you avoid <span class="pill">lavender</span></span>
+        <span class="row">hides under many <img class="ball" src="assets/seve-ball-1.png" alt=""><img class="ball" src="assets/seve-ball-2.png" alt=""> names</span>
+        <span class="row">on the label.</span>
+      </h2>
+      <div class="pb__challenge">
+        <em>Challenge</em>
+        <p class="body">People with sensitive skin know what irritates them. But labels speak INCI — Latin names, where one plant appears as two, three or more ingredients, and “parfum” can stand for hundreds of substances. Shops let you filter by skin type, never by what you avoid. So people google every name, guess — and still react.</p>
+      </div>
+      <div class="stats">
+        <div class="stat"><div class="stat__n">81<small>%</small></div><p class="body-s">of consumers don’t recognise the ingredients on their labels</p><div class="src"><sup>[1]</sup><span>Label Insight</span></div></div>
+        <div class="stat"><div class="stat__n">2<small>%</small></div><p class="body-s">of women always understand what’s inside</p><div class="src"><sup>[2]</sup><span>Label Insight</span></div></div>
+        <div class="stat"><div class="stat__n">200<small>+</small></div><p class="body-s">substances can hide under the word “parfum”</p><div class="src"><sup>[3]</sup><span>Pai Skincare</span></div></div>
+      </div>
+      <div class="bento">
+        <div><div class="seg"><span>Skin type</span><span>Concern</span><span>Price</span></div></div>
+        <div><div class="plant"><div class="plant__h"><b>lavender</b><span>= 4 names</span></div><div class="plant__r">Lavandula Angustifolia Oil</div><div class="plant__r">Linalool</div><div class="plant__r">Limonene</div><div class="plant__r">Parfum</div></div></div>
+        <div class="cta"><div class="pbtn">Filter by what I avoid<i>↗</i></div></div>
+      </div>
+    </section>
+
+    <section class="sec rs" aria-label="Research">
+      <div class="rs__intro">
+        <div class="rs__left">
+          <div class="sec__label"><span>03</span><span>Research</span></div>
+          <h2 class="h2">Questions<br>first.<br><span>Pixels later.</span></h2>
+          <div class="checks"><span>Real surveys</span><span>User stories</span><span>No guessing</span></div>
+          <p class="body-s">Before designing anything, I ran a step-by-step discovery with Claude. Each step asks one simple question — and the next one can’t start until the answer is backed by real data.</p>
+          <a class="rs__cta" href="#artifacts"><u>See the artifacts</u><i>↓</i></a>
+        </div>
+        <div class="rp">
+          <img class="base" src="assets/seve-research-photo.jpg" alt="Maya, 33 — sensitive skin, reads every label">
+          <img class="blur" src="assets/seve-research-photo-wide.jpg" alt="">
+          <div class="lens"><img src="assets/seve-research-photo-wide.jpg" alt=""></div>
+          <div class="shade"></div>
+          <span class="pillw">Who we design for</span>
+          <div class="cap"><b>Maya, 33</b><span>Sensitive skin · reads every label</span></div>
+        </div>
+        <div class="rs__right">
+          <div class="meth body-s"><span>Method</span><span>ai-product-discovery</span></div>
+          <div class="meth body-s"><span>Stages</span><span>10 questions, 4 phases</span></div>
+          <div class="meth body-s"><span>Segment</span><span>Women 28–40, sensitive skin</span></div>
+          <div class="qcard"><img src="assets/seve-quote-avatar.jpg" alt=""><p class="body">It started with one question: why can’t a person with sensitive skin understand her own skincare? The research turned that into a product.</p></div>
+        </div>
+      </div>
+      <div class="phases" id="artifacts">
+        <div class="phase"><div class="phase__h"><span>Phase 01</span><span>Steps 1–2</span></div><h3>Understand</h3><div class="q body-s"><b class="on">1</b>Who is it for?</div><div class="q body-s"><b>2</b>Where does it hurt?</div></div>
+        <div class="phase"><div class="phase__h"><span>Phase 02</span><span>Steps 3–4</span></div><h3>Prove</h3><div class="q body-s"><b>3</b>What do people complain about?</div><div class="q body-s"><b>4</b>What already exists?</div></div>
+        <div class="phase"><div class="phase__h"><span>Phase 03</span><span>Steps 5–6</span></div><h3>Decide</h3><div class="q body-s"><b>5</b>Where is the gap?</div><div class="q body-s"><b>6</b>What do we build first?</div></div>
+        <div class="phase"><div class="phase__h"><span>Phase 04</span><span>Steps 7–10</span></div><h3>Plan</h3><div class="q body-s"><b>7</b>How do we test demand?</div><div class="q body-s"><b>8</b>What is the ideal journey?</div><div class="q body-s"><b>9</b>How do we build it?</div><div class="q body-s"><b>10</b>How do we know it works?</div></div>
+      </div>
+    </section>
+
     <img src="assets/seve-04-cjm.jpg" alt="Sève — Customer journey map" loading="lazy">
     <img src="assets/seve-05-pain-market.jpg" alt="Sève — Pain points and market" loading="lazy">
     <img src="assets/seve-06-insights.jpg" alt="Sève — Insights" loading="lazy">
