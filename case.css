@@ -75,7 +75,7 @@
 /* ---------- 02 Problem ---------- */
 .pb{padding-top:clamp(20px,2.08vw,40px)}
 .pb__h{margin-top:clamp(24px,2.5vw,48px);display:flex;flex-wrap:wrap;align-items:center;column-gap:.21em;row-gap:0}
-.pb__h .pill{display:inline-flex;align-items:center;padding:.25em .75em;border-radius:999px;background:#e3f56b;font-size:.4167em;letter-spacing:-.03em;line-height:1}
+.pb__h .lav{display:inline-flex;align-items:center;padding:.25em .75em;border-radius:999px;background:#e3f56b;font-size:.4167em;letter-spacing:-.03em;line-height:1}
 .pb__h .row{display:flex;align-items:center;gap:.21em;flex-wrap:wrap;width:100%}
 .pb__h .ball{width:.8333em;height:.8333em;border-radius:50%;object-fit:cover;flex:none}
 .pb__challenge{display:flex;justify-content:space-between;gap:48px;margin-top:clamp(56px,6.25vw,120px)}
