@@ -5,7 +5,7 @@
 .lc .lc__sub{left:21.287cqw;top:4.084cqw;width:54.208cqw;text-align:center;font-family:'Times New Roman',Times,serif;font-weight:400;text-transform:none;font-size:max(15px,3.960cqw);line-height:1.1}
 .lc .lc__title{left:17.822cqw;top:11.2cqw;font-size:10.6cqw;line-height:1;letter-spacing:-.045em;text-transform:lowercase;color:#202539;white-space:nowrap;font-weight:400;font-family:'Inter',sans-serif}
 .lc .lc__sculpt{left:28.094cqw;top:14.233cqw;width:39.975cqw;height:51.733cqw;overflow:hidden}
-.lc .lc__sculpt img{width:100%;height:100%;object-fit:cover;display:block}
+.lc .lc__sculpt img{width:100%;height:100%;aspect-ratio:auto;object-fit:cover;display:block;background:none;border-radius:0;transform:none!important;transition:none}
 .lc .lc__side{display:flex;align-items:center;justify-content:center;writing-mode:vertical-rl;text-orientation:sideways;font-size:max(8.5px,1.733cqw);letter-spacing:-.02em;line-height:1.2;white-space:nowrap;width:2.104cqw}
 .lc .lc__side--l{transform:rotate(180deg)}
 .lc .lc__tag{left:32.550cqw;top:68.441cqw;width:34.158cqw;text-align:center;font-size:max(8.5px,1.733cqw);letter-spacing:-.02em;line-height:1.2}
@@ -18,6 +18,5 @@
 .lc--card{container-type:inline-size;aspect-ratio:16/9;align-items:center;border-radius:var(--radius);overflow:hidden;transition:transform .5s ease}
 .case:hover .lc--card{transform:scale(1.01)}
 .lc--card .lc__stage{width:72.14cqw;min-width:0}
-.lc--card .lc__sculpt img{mix-blend-mode:multiply}
 .lc .lc__stage>p{color:#3b3b3b}
 .lc .lc__stage>p.lc__title{color:#202539}
