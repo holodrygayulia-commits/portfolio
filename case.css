@@ -203,9 +203,9 @@
 .st .r2{grid-row:2}.st .r3{grid-row:3}.st .r4{grid-row:4}.st .r5{grid-row:5}.st .r7{grid-row:7}.st .r8{grid-row:8}
 .st .c--ph,.st .c--emo{display:none}
 .chip{display:inline-block;padding:.35em .8em;border-radius:999px;border:1px solid var(--line);font-family:var(--geist)}
-.pill{display:inline-flex;align-items:center;gap:.6em;font-family:var(--geist);font-weight:500}
-.pill b{display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:#161816;color:#fff;font-weight:400;font-size:.85em}
-.is-key .pill b{background:#e3f56b;color:#161816}
+.sp{display:inline-flex;align-items:center;gap:.6em;font-family:var(--geist);font-weight:500}
+.sp b{display:grid;place-items:center;width:1.9em;height:1.9em;border-radius:50%;background:#161816;color:#fff;font-weight:400;font-size:.85em}
+.is-key .sp b{background:#e3f56b;color:#161816}
 .r5{font-family:var(--serif);font-style:italic;color:#4a4f48}
 .r7{color:var(--mut)}.r7 .dash{margin-right:.4em}
 .ans{display:flex;gap:.5em;padding:.7em .8em;border-radius:12px;background:#f2f3f0;font-family:var(--geist)}
