@@ -449,3 +449,18 @@
   .co__c{min-height:300px}
   .ty{min-height:340px}
 }
+
+/* mobile fixes: formula card, segmented control, market-map ghost label */
+.seg span{white-space:nowrap}
+@container (max-width:480px){.mp__a--ls{display:none}}
+@media (max-width:900px){
+  .tile--card{padding:16px}
+  .fit{width:100%;font-size:13px;padding:1.6em}
+  .fit__head{font-size:2.2em}
+  .fit__item{gap:1em}
+  .fit__img{width:6.5em;height:7.5em}
+  .fit__row{flex-wrap:wrap;gap:.2em 1em}
+  .fit__btn{padding:1em}
+  .bento .seg{max-width:calc(100% - 24px)}
+  .seg span{padding:.7em 1.1em;font-size:1.1em}
+}
